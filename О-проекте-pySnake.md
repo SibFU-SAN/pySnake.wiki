@@ -16,5 +16,5 @@
 - [Терентьев Андрей](https://github.com/qpexlegendary) _(Занимался backend разработкой)_
 - [Бочкарев Александр](https://github.com/AlexandarViWE) _(Занимался frontend разработкой)_
 
-В проекте была использована библиотека [CodeMirror](https://codemirror.net/) для подстветки синтаксиса.
+В проекте была использована библиотека [CodeMirror](https://codemirror.net/) для подсветки синтаксиса.
 
